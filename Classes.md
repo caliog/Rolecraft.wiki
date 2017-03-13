@@ -23,4 +23,4 @@ E.g. `xox: SwordSpell` means the player has to perform a **left-right-left**-cli
         xoo: ArmorSpell
         xox: SwordSpell
 
-The `chat-color` key, defines the color of the **Warrior** prefix in the inGame chat.
+The `chat-color` key defines the color of the **Warrior** prefix in the inGame chat.
