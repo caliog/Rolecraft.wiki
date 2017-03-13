@@ -5,7 +5,7 @@ Each class can be equipped with different spells and a different specialization 
 * Vitallity
 * Intelligence
 
-**Strength** increases the defense and the damage of a player, while **Dexterity** only imrpoves defense and certain spells.  
+**Strength** increases the defense and the damage of a player, while **Dexterity** improves defense and certain spells.  
 **Vitallity** improves the health of the player and **Intelligence** is needed to cast powerful spells.
 
 To edit/create a class open *plugins/Rolecraft/Classes/classes.yml*. There you will be able to specify the start-stats of your class. To give a class access to a spell, you will have to define a combination of **x** and **o**'s, which stand for **left-** and **right-**click.  
