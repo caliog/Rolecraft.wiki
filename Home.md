@@ -2,7 +2,7 @@ Rolecraft is a really big rpg plugin which mainly provides classes, spells, ques
 
 ### How can I create ..  
 #### [[.. classes?|Classes]]  
-#### .. weapons?  
+#### [[.. weapons?|Weapons]]  
 #### .. spells?  
 #### .. mobs?  
 #### .. quests?
