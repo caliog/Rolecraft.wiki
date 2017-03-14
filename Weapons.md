@@ -1,8 +1,8 @@
-* [[Video Tutorial|Weapons#Video Tutorail with Mic.jar]]
-* [[Manually |Weapons#Manually]]
-  * [[Weapons|Weapons#Weapons]]
-  * [[Armor|Weapons#Armor]]
-* [[How to get your weapons in game|Weapons#How to get your weapons in game]]
+* [[Video Tutorial|Weapons#video-tutorail-with-micjar]]
+* [[Manually |Weapons#manually]]
+  * [[Weapons|Weapons#weapons]]
+  * [[Armor|Weapons#armor]]
+* [[How to get your weapons in game|Weapons#how-to-get-your-weapons-in-game]]
 
 
 ### Video Tutorial with MIC.jar
