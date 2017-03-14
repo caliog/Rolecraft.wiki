@@ -33,3 +33,6 @@ Now copy this example:
 * **extra-spawn-time**: (seconds) if a mob dies it will respawn after this amount of time + the time you have given in the **config.yml**.
 * **equipment**: decide what weapons/armor your mob bears. [Possible Values](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 * **drops**: a list of items which the mob drops on death. The expression `'20%APPLE:5` means there is a **20%** chance the mob will drop **5 Apples**. Except from the usual [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), you can also use the name of a custom item you created with Rolecraft.
+### Spawn your Mobs
+To spawn mobs with Rolecraft you can create a **mob-spawn-zone** somewhere in your world. You can decide which kind of monsters and how many of them spawn in such a spawn-zone.  
+To create one type `/msz create <name of your mob> <radius> <amount>`.
