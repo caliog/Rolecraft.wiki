@@ -49,5 +49,7 @@ Here is an example:
       DODGE: 5
 
 ### How to get your weapons in game
-If you have created some weapons/armor you can get them in game by the command `/item <name> [level]`.  
-Of course you don't want your players to be able to use this command, but they still should be able to use the weapons. This is possible by creating a [[trader|Villagers#Trader]] or setting your weapon as a [['drop item' of some monster|Mobs]].
+If you have created some weapons/armor you can get them in game by the command:  
+`/item <name> [level]`.  
+Of course you don't want your players to be able to use this command, but they still should be able to use the weapons.  
+This is possible by creating a [[trader|Villagers#Trader]] or setting your weapon as a [['drop item' of some monster|Mobs]].
