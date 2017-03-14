@@ -1,3 +1,10 @@
+* [[Video Tutorial|#Video Tutorail with Mic.jar]]
+* [[Manually |#Manually]]
+  * [[Weapons|#Weapons]]
+  * [[Armor|#Armor]]
+* [[How to get your weapons in game|#How to get your weapons in game]]
+
+
 ### Video Tutorial with MIC.jar
 There is a (German) video tutorial about how to create Mobs, Weapons and Armor with the MIC.jar: [Youtube Video](https://www.youtube.com/watch?v=hEsQBBFzhr0)  
 ### Manually
