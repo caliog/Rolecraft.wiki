@@ -1,5 +1,6 @@
 ### Video Tutorial
-There is (German) video tutorial about how to create mobs with the MIC.jar: [Video Tutorial](https://www.youtube.com/watch?v=hEsQBBFzhr0)
+There is (German) video tutorial about how to create mobs with the MIC.jar: [Mobs Tutorial](https://www.youtube.com/watch?v=hEsQBBFzhr0)  
+There is another video about how to use pets in game: [Pets Tutorial](https://www.youtube.com/watch?v=OnKi6py4iCs)
 ### Manually
 To create/edit mobs manually, navigate to *plugins/Rolecraft/Mobs* and create a YAML file named like you want to name your monster. E.g. `Zombie Soldier.yml`  
 Now copy this example:  
