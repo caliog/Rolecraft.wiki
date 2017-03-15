@@ -4,3 +4,5 @@
 * **[[Weapons|Weapons]]**
 * **[[Mobs|Mobs]]**
 * **[[Quests|Quests]]**
+***
+* **[[Commands|Commands]]**
