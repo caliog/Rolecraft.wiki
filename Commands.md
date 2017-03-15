@@ -75,3 +75,7 @@ means that name is required! level <i>or</i> amount is optional and tradeable is
 <tr id="row"><td>/quest edit &#60;name&#62; [required_quest]</td><td>rc.quest.edit</td><td>Open quest-edit-menu to create and edit quests.</td></tr>
 <tr id="row"><td>/quest book</td><td>rc.quest.book</td><td>Get the Book of Quests.</td></tr>
 </table>
+
+### User Permissions
+* rc.group.*
+* rc.quest.book
