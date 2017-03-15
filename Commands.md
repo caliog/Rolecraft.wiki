@@ -34,10 +34,10 @@ means that name is required! level <i>or</i> amount is optional and tradeable is
 
 <tr><th><a name="guard">Guard Commands</a></th><th>Permission</th><th>Description</th></tr>
 <tr id="row"><td>/guard create &#60;name&#62;</td><td>rc.guard.create</td><td>Create a guard at your current position.</td></tr>
-<tr id="row"><td>/guard remove</td><td>rolecraft.guard.remove</td><td>Remove the closest guard.</td></tr>
+<tr id="row"><td>/guard remove</td><td>rc.guard.remove</td><td>Remove the closest guard.</td></tr>
 <tr id="row"><td>/guard attack &#60attack..&#62;</td><td>rc.guard.attack</td><td>Changes the guard's attacking behaviour.You can set attack to monsters,animals,players,all,none or any combination of these. E.g. /guard attack monsters animals </td></tr>
 <tr id="row"><td>/guard path &#60;pathname&#62;</td><td>rc.guard.path</td><td>Assign a path to the closest guard.Type '/guard path remove' to remove it again.</td></tr>
-<tr id="row"><td>/guard equip</td><td>rolecraft.guard.equip</td><td>The guard copies your armor and the weapon you bear.<td></tr>
+<tr id="row"><td>/guard equip</td><td>rc.guard.equip</td><td>The guard copies your armor and the weapon you bear.<td></tr>
 
 <tr><th><a name="path">Path Commands</a></th><th>Permission</th><th>Description</th></tr>
 <tr id="row"><td>/path create &#60;name&#62; &#60;initdelay&#62; [cpdelay]</td><td>rc.path.create</td><td>Create a path. The guard will wait <i>initdelay</i> seconds until he starts walking the path and the guard will wait <i>cpdelay</i> seconds at each checkpoint before he continues.</td></tr>
