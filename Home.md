@@ -1,11 +1,12 @@
 Rolecraft is a really big rpg plugin which mainly provides classes, spells, quests and custom mobs and weapons.  
 
-### How can I create ..  
-#### [[.. classes?|Classes]]  
-#### [[.. weapons?|Weapons]]  
-#### .. spells?  
-#### [[.. mobs?|Mobs]]  
-#### [[.. quests?|Quests]]
+### Learn about:  
+* [[Classes|Classes]]  
+* [[Weapons & Armor|Weapons]]  
+* [[Spells|Spells]]  
+* [[Mobs & Pets|Mobs]]
+* [[Villagers|Villagers]]  
+* [[Quests|Quests]]
 ***
 Not found what you were looking for ?   
 Please comment your question !
