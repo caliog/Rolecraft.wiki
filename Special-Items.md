@@ -1,0 +1,26 @@
+## Skillstar
+A player receives 3 Skillstars on each level-up, with one Skillstar he can upgrade one of his skills:  
+* Strength
+* Dexterity
+* Intelligence
+* Vitallity  
+
+`/item skillstar`
+## Health Potion I, II, III
+There are Rolecraft specific health-potions which increase the health of the player who consumes one by:
+* 1 heart - Health Potion I
+* 2 hearts - Health Potion II
+* 3 hearts - Health Potion III  
+
+`/item "Health Potion I"`
+
+## Apple I,II
+These golden apples are very similar to the health potion, but they give:
+* 50% of your hearts - Apple I
+* 100% of your hearts - Apple II
+
+`/item "Apple I"`
+
+## Book of Quests
+The Questbook or 'Book of Quest' shows your uncompleted quests. To use it you simply have to right-click it.  
+`/quest book`
