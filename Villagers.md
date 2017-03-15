@@ -11,7 +11,8 @@ You can equip the guard by typing <b>/guard equip</b>. The guard will copy your 
 </div>
 <h2><a name="priest">Priests</a></h2>
 <div id=text> 
-Priest can change a player's class. If you name your priest <i>Warrior</i> by typing <b>/priest create <i>Warrior</i></b>,<br>
+Priest can change a player's class. If you name your priest <i>Warrior</i> by typing <br>
+<b>/priest create <i>Warrior</i></b>,<br>
 your players will be able to switch their class to <i>Warrior</i> by talking to the priest.<br>
 </div>
 <h2><a name="trader">Traders</a></h2>
