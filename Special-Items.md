@@ -10,7 +10,7 @@ A player receives 3 Skillstars on each level-up, with one Skillstar he can upgra
 There are Rolecraft specific health-potions which increase the health of the player who consumes one by:
 * 1 heart - Health Potion I
 * 2 hearts - Health Potion II
-* 3 hearts - Health Potion III  
+* 4 hearts - Health Potion III  
 
 `/item "Health Potion I"`
 
