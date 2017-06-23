@@ -24,3 +24,9 @@ These golden apples are very similar to the health potion, but they give:
 ## Book of Quests
 The Questbook or 'Book of Quest' shows your uncompleted quests. To use it you simply have to right-click it.  
 `/quest book`
+
+## Book of Spells
+The Spellbook or 'Book of Spells' shows the spells of your class. Each time you level up, you will be able to power-up one of your spells.  
+To do so, right-click the spellbook and then click the spell you want to power-up.
+
+`/spellbook`
