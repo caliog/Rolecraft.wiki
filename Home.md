@@ -11,6 +11,7 @@ Rolecraft is a really big rpg plugin which mainly provides classes, spells, ques
 Some interesting stuff:  
 * [[Special Rolecraft Items|Special Items]]
 * [[Commands & Permissions|Commands]]
+* [Video Tutorials](https://www.youtube.com/playlist?list=PL1lG4QRi8ESfV71Qe_WcgZG-T0z5axUhe)
 ***
 Not found what you were looking for ?   
-Please comment your question [here](https://dev.bukkit.org/projects/rolecraft)!
+Please comment your question on the [bukkit page](https://dev.bukkit.org/projects/rolecraft)!
