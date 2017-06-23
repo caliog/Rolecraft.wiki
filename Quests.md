@@ -5,7 +5,7 @@ Think about what items the quester has to collect, which he gets as a reward and
 `/quest edit <name of your quest> [required quest]`  
 If you enter a *required quest*, the player has to complete the *required quest* first to accept the one you are just creating.  
 Now there will pop up a menu like this:  
-![Quest Editor Menu](http://caliog.org/downloads/quest_menu.png)  
+![Quest Editor Menu](http://caliog.org/downloads/quest_menu_1.png)  
 Here you will be able to specify these values:  
 * the **wanted mobs** (only custom mobs)
 * the items the quester has to **collect**
