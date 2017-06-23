@@ -2,6 +2,7 @@
 ***
 * **[[Classes|Classes]]**
 * **[[Weapons|Weapons]]**
+* **[[Spells|Spells]]**
 * **[[Mobs & Pets|Mobs]]**
 * **[[Villagers|Villagers]]**
 * **[[Quests|Quests]]**
