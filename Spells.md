@@ -52,11 +52,14 @@ with the time in ticks (one second = 20 ticks).
 In this example the time is dependent of the power of the spell.
 
 5. Now you can add whatever you want to happen. Some important methods are:  
-  * **getPlayer()**, which returns the RolecraftPlayer using the spell.
-  * **getPower()**, which returns the power of the spell.
-  * **getDamage()** & **getDefense()**, the values entered in the .yml file of this spell (you could also override them here).
-  * **Manager.scheduleRepeatingTask**(Runnable task, long i, long j, long k) which starts repeating the task every j tick after i ticks and cancels it after k ticks.  
+    * **getPlayer()**, which returns the RolecraftPlayer using the spell.
+    * **getPower()**, which returns the power of the spell.
+    * **getDamage()** & **getDefense()**, the values entered in the .yml file of this spell (you could also override them here).
+    * **Manager.scheduleRepeatingTask**(Runnable task, long i, long j, long k) which starts repeating the task every j tick after i ticks and cancels it after k ticks.  
 ![final.png](http://caliog.org/wiki/images/final.png)  
 In this example we shoot a lot of arrows (one each 250ms) and set it on fire. 
+6. Final step: Do not forget to add a file called **spell.info** in the root directory of your java project.  
+This file should contain the path to your spell classes, e.g. **org.caliog.SpellCollection.Flamethrower**.  
+If you have more than one spell class, write them each in a different line.  
 
 You can find more examples in the [SpellCollection repo](https://github.com/caliog/SpellCollection/tree/master/src/org/caliog/SpellCollection).
