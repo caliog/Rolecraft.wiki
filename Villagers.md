@@ -37,15 +37,17 @@ Traders can sell or barter items with players.<br>
  </div>
     <a name="conversations"><h1>Conversations</h1></a>
     <div id=text>
-      <b>First of all</b>: Every message should be similar to this format:<br>
-      <br><code>ID#MESSAGE#TYPE#TARGET</code><br>
-      <br>
+      There are four variables you have to fill for each message:<br>
+      <ul>
+      <li> via command: /trader talk <b>ID</b> "<b>MESSAGE</b>"  <b>TYPE</b> <b>TARGET</b></li>
+      <li> via file: '<b>ID</b>':  '<b>MESSAGE</b>#<b>TYPE</b>#<b>TARGET</b>'</li>
+      </ul>
       Where <b>MESSAGE</b> is the actual message, which will be sent to players.<br>
       <b>TYPE</b> can be <i>TEXT, QUESTION</i> or <i>END</i>.<br>
       A <i>QUESTION</i> has to be answered to continue the conversation.<br>
       Left click means <b>Yes!</b> and right click means <b>No!</b><br>
       <i>END</i>&nbsp;&nbsp;just clarifies that the conversation is over after this message.<br>
-      <b>TARGET</b> is the message which should be sent if the answer to a question is no!<br>
+      <b>TARGET</b> is the id of the message which should be sent, if the answer to a question is no!<br>
       If your <b>TYPE</b> is not <i>QUESTION</i> you don't need a <b>TARGET</b>.<br>
       <br>
       E.g. these lines in a quest file:<br>
