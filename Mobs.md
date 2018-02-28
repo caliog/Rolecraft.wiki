@@ -2,9 +2,11 @@
 There is (German) video tutorial about how to create mobs with the MIC.jar: [Mobs Tutorial](https://www.youtube.com/watch?v=hEsQBBFzhr0)  
 There is another video about how to use pets in game: [Pets Tutorial](https://www.youtube.com/watch?v=OnKi6py4iCs)
 ### Create a mob manually
-To create/edit mobs manually, navigate to *plugins/Rolecraft/Mobs* and create a YAML file named like you want to name your monster. E.g. `Zombie Soldier.yml`  
+To create/edit mobs manually, navigate to *plugins/Rolecraft/Mobs* and create a YAML file.
+E.g. `ZombieSoldier1.yml`  
 Now copy this example:  
 
+    name: Zombie Soldier
     entity-type: ZOMBIE
     level: 1
     hitpoints: 10
@@ -23,6 +25,7 @@ Now copy this example:
     drops:
       - '20%APPLE:5'
       - '5%IRON_INGOT:1'
+* **name**: of course is the name of the mob.
 * **entity-type**: is the 'body' of your monster, you can see all of them [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 * **level**: is the level of your monster. A player with a higher level will not receive all of the experience when he kills the mob.
 * **hitpoints**: the health/life points of the mob.
