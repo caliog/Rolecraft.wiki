@@ -22,6 +22,9 @@ means that name is required! level <i>or</i> amount is optional and tradeable is
 <tr id="row"><td>/rolecraft mic</td><td>rc.mic</td><td>Try to install the Mobs & Items Creator!</td></tr>
 <tr id="row"><td>/rolecraft backup</td><td>rc.backup</td><td>Create a backup in plugins/rolecraft/Data/Backups!</td></tr>
 <tr id="row"><td>/rolecraft class <class-name> [player]</td><td>rc.class</td><td>Change a player's class.</td></tr>
+<tr id="row"><td>/rolecraft mobs [page]</td><td>rc.mobs</td><td>List all of your mobs.</td></tr>
+<tr id="row"><td>/rolecraft weapons [page]</td><td>rc.weapons</td><td>List all of your weapons.</td></tr>
+<tr id="row"><td>/rolecraft armor [page]</td><td>rc.armor</td><td>List all of your armor.</td></tr>
 <tr id="row"><td>/level set &#60;player&#62; &#60;level&#62;</td><td>rc.level.set</td><td>Changes the level of a player.</td></tr>
 <tr id="row"><td>/level reset &#60;player&#62;</td><td>rc.level.reset</td><td>Sets experience, level and all skills to zero.</td></tr>
 <tr id="row"><td>/item &#60;name&#62; [level|amount] [tradeable]</td><td>rc.level.reset</td><td>Gives you the custom item with given level if possible.</td></tr>
