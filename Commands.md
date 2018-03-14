@@ -66,6 +66,7 @@ means that name is required! level <i>or</i> amount is optional and tradeable is
 
 <tr><th><a name="trader">Trader Commands</a></th><th>Permission</th><th>Description</th></tr>
 <tr id="row"><td>/trader create &#60;name&#62;</td><td>rc.trader.create</td><td>Create a trader at your position.</td></tr>
+<tr id="row"><td>/trader edit</td><td>rc.trader.edit</td><td>Edit trader's shop in a menu.</td></tr>
 <tr id="row"><td>/trader add [price]</td><td>rc.trader.recipe</td><td>Add a sell recipe to the trader. See <a href="Villagers#trader">trader tutorial</a> for more information.</td></tr>
 <tr id="row"><td>/trader del</td><td>rc.trader.recipe</td><td>Deletes a recipe.</td></tr>
 
