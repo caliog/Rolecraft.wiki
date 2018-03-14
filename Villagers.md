@@ -17,7 +17,15 @@ your players will be able to switch their class to <i>Warrior</i> by talking to 
 </div>
 <h2><a name="trader">Traders</a></h2>
 <div id=text> 
-Traders can sell or barter items with players.<br>
+Traders can sell or barter items with players in two ways:<br>
+1. With a custom "sale" menu (easiest):
+Stand close to a trader villager and type <b>/trader edit</b><br>
+A menu pops up and you can drag & drop items inside.<br>
+To edit their price,
+press <b>SHIFT</b> and click an item.<br>
+Now you can enter the price of the item in the chat.<br>
+Do not forget to save your edits.<br><br>
+2.The traditional way:<br>
 <b>Sell</b>:
 <ol>
 <li>Take the item you want to sell in your hand.</li>
@@ -61,11 +69,11 @@ Traders can sell or barter items with players.<br>
 <br><br>
       or as command for a Villager: (quotation marks are important)<br>
 
-      /trader talk 0 "Hello my Name is Peter" TEXT
-      /trader talk 1 "Do you need some help?" QUESTION 4
-      /trader talk 2 "OK, go to the website to find out..." TEXT
-      /trader talk 3 "OK, everything clear?" QUESTION 2
-      /trader talk 4 "OK, see you!" END
+      /vg talk 0 "Hello my Name is Peter" TEXT
+      /vg talk 1 "Do you need some help?" QUESTION 4
+      /vg talk 2 "OK, go to the website to find out..." TEXT
+      /vg talk 3 "OK, everything clear?" QUESTION 2
+      /vg talk 4 "OK, see you!" END
       
 Would cause this:<br>  
       </div>
