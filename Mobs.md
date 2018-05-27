@@ -3,7 +3,7 @@ There is (German) video tutorial about how to create mobs with the MIC.jar: [Mob
 There is another video about how to use pets in game: [Pets Tutorial](https://www.youtube.com/watch?v=OnKi6py4iCs)
 ### Create a mob manually
 To create/edit mobs manually, navigate to *plugins/Rolecraft/Mobs* and create a YAML file.
-E.g. `ZombieSoldier1.yml`  
+E.g. `ZombieSoldier-1.yml`  
 Now copy this example:  
 
     name: Zombie Soldier
@@ -25,7 +25,7 @@ Now copy this example:
     drops:
       - '20%APPLE:5'
       - '5%IRON_INGOT:1'
-* **name**: of course is the name of the mob.
+* **name**: is the name of the mob which will be displayed above its head.
 * **entity-type**: is the 'body' of your monster, you can see all of them [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 * **level**: is the level of your monster. A player with a higher level will not receive all of the experience when he kills the mob.
 * **hitpoints**: the health/life points of the mob.
@@ -40,3 +40,5 @@ Now copy this example:
 ### Spawn your Mobs
 To spawn mobs with Rolecraft you can create a **mob-spawn-zone** somewhere in your world. You can decide which kind of monsters and how many of them spawn in such a spawn-zone.  
 To create one type `/msz create <name of your mob> <radius> <amount>`.
+
+If you have multiple mobs named *ZombieSoldier* you can use the filename in this command instead, which should be unique, e.g. **ZombieSoldier-1**.
