@@ -1,6 +1,8 @@
-### Video Tutorial
+### Video Tutorial _(outdated)_
 There is (German) video tutorial about how to create mobs with the MIC.jar: [Mobs Tutorial](https://www.youtube.com/watch?v=hEsQBBFzhr0)  
 There is another video about how to use pets in game: [Pets Tutorial](https://www.youtube.com/watch?v=OnKi6py4iCs)
+### Webinterface
+You can use [this form](http://caliog.org/mic/mob/) to create mob files.
 ### Create a mob manually
 To create/edit mobs manually, navigate to *plugins/Rolecraft/Mobs* and create a YAML file.
 E.g. `ZombieSoldier-1.yml`  
