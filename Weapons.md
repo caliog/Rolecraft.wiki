@@ -5,8 +5,11 @@
 * [[How to get your weapons in game|Weapons#how-to-get-your-weapons-in-game]]
 
 
-### Video Tutorial with MIC.jar
+### Video Tutorial with MIC.jar _(outdated)_
 There is a (German) video tutorial about how to create Mobs, Weapons and Armor with the MIC.jar: [Youtube Video](https://www.youtube.com/watch?v=hEsQBBFzhr0)  
+### Webinterface
+* [Weapon](http://caliog.org/mic/weapon)
+* [Armor](http://caliog.org/mic/armor)
 ### Manually
 #### Weapons
 Navigate to *plugins/Rolecraft/Items/Weapons* and create a YAML file named by your weapon, e.g. *Excalibur.yml*.  
