@@ -1,10 +1,10 @@
 Spells can be various things, most of them give you a magically created advantage in battle.  
-There are passive spells, like those which increase your defense or damage and active spells, which create big explosions.  
-Each spell has a power, which can be increased after you level up.  
+There are passive spells, like those which increase your defense or damage and active spells, those creating big explosions and such stuff.  
+Each spell has a _power_, which can be increased after you level up.  
 The power decides how strong the spell is, e.g. the damage/defense or the radius the spell takes place in or the time the spell is active.
 
 ### Where to find and configure spells
-You can find all available spells in the folder `Rolecraft/Spells` as YAML files.  
+You can find most available spells in the folder `Rolecraft/Spells` as YAML files.  
 Inside such a file you can configure the `min-level` players need to use the spell, the `max-power` you can get this spell and how much extra `damage/defense` players get while using this spell.  
 
     min-level: 1 
@@ -32,6 +32,10 @@ To see which *castcode* you have to use to cast a spell, just hover over it with
 
 To cast a spell, you have to hold a rolecraft weapon in your hand. Now click the *castcode* to cast your spell.  
 E.g. **left-right-left** (you may have to press shift during the first mouse click).
+
+### How to create a _**curse**_
+work in progress..
+
 
 ### How to create your own spells
 If you know how to code with java and craftbukkit you can create your own spells.  
