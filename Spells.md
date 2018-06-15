@@ -5,8 +5,9 @@ The power decides how strong the spell is, e.g. the damage/defense or the radius
 
 ### Where to find and configure spells
 You can find most available spells in the folder `Rolecraft/Spells` as YAML files.  
-Inside such a file you can configure the `min-level` players need to use the spell, the `max-power` you can get this spell and how much extra `damage/defense` players get while using this spell.  
-
+Inside such a file you can change the name of the spell, configure the `min-level` players need to use the spell, the `max-power` you can level this spell and how much extra `damage/defense` players get while using this spell.  
+    
+    name: <custom-name>
     min-level: 1 
     max-power: 20 
     damage:  
@@ -22,6 +23,32 @@ Inside such a file you can configure the `min-level` players need to use the spe
       '20': 6  
 E.g. this spell would add 3 damage if the spell has a power between 9 and 17 and 4 defense if the spell has a power between 10 and 20.
 
+### How to create a _**curse**_
+A curse is a prototype of an attack spell. If its triggered it shoots particles at the player's target, the type can be configured. To create a new curse, create a .yml file in the spells folder which looks like this:
+
+    min-level: 1
+    max-power: 60
+    damage:
+      '1': 2
+      '5': 3
+      '10': 4
+      '20': 5
+      '30': 6
+      '40': 7
+      '55': 8
+      '60': 9
+    defense:
+      '1': 0
+    curse:
+      color: COLORED
+      direction: RAY
+
+The color value determines the type and the color of the particles. Other possible values are:
+
+color: `BLACK, WHITE, COLORED, COLORFUL, GREEN, SPARK, DUST, HEART, REDSTONE, PORTAL`
+
+direction: `RAY, CONE, FULL, TWIRL, AUTO_TARGET`
+
 ### How to assign spells to classes
 See [[Classes|Classes]] page.
 
@@ -32,9 +59,6 @@ To see which *castcode* you have to use to cast a spell, just hover over it with
 
 To cast a spell, you have to hold a rolecraft weapon in your hand. Now click the *castcode* to cast your spell.  
 E.g. **left-right-left** (you may have to press shift during the first mouse click).
-
-### How to create a _**curse**_
-work in progress..
 
 
 ### How to create your own spells
