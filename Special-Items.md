@@ -30,3 +30,10 @@ The Spellbook or 'Book of Spells' shows the spells of your class. Each time you 
 To do so, right-click the spellbook and then click the spell you want to power-up.
 
 `/spellbook`
+
+## Money
+The "money item" can be used only with Vault. You can use it as a reward for a quest or to make payment easier with [[traders | Villagers#traders]]. The name of the item (and therefore the command to get it) depends on your (Vault) currency name.
+
+If a regular player receives a money item it should automatically be transferred to his/her bank account. To do this manually, hold the money item in your main hand and do a right-click.
+
+`/item <currency-name|default=money>`
