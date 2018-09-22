@@ -24,7 +24,7 @@ Inside such a file you can change the name of the spell, configure the `min-leve
 E.g. this spell would add 3 damage if the spell has a power between 9 and 17 and 4 defense if the spell has a power between 10 and 20.
 
 ### How to create a _**curse**_
-[Youtube Demo](https://youtu.be/fn2MShlz_8w)
+[![Video Tutorial](http://img.youtube.com/vi/fn2MShlz_8w/0.jpg)](https://youtu.be/fn2MShlz_8w "Click to watch")
 
 A curse is a prototype of an attack spell. If its triggered it shoots particles at the player's target, the type can be configured. To create a new curse, create a .yml file in the spells folder which looks like this:
 
