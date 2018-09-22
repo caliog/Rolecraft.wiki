@@ -1,15 +1,22 @@
-* [[Video Tutorial|Weapons#video-tutorail-with-micjar]]
+* [[Video Tutorial|Weapons#in-game-item-editor-(via-gui)]]
+* [[How to get your weapons in game|Weapons#how-to-get-your-weapons-in-game]]
 * [[Manually |Weapons#manually]]
   * [[Weapons|Weapons#weapons]]
   * [[Armor|Weapons#armor]]
-* [[How to get your weapons in game|Weapons#how-to-get-your-weapons-in-game]]
 
 
-### Video Tutorial with MIC.jar _(outdated)_
-There is a (German) video tutorial about how to create Mobs, Weapons and Armor with the MIC.jar: [Youtube Video](https://www.youtube.com/watch?v=hEsQBBFzhr0)  
-### Webinterface
-* [Weapon](http://caliog.org/mic/weapon)
-* [Armor](http://caliog.org/mic/armor)
+
+### In Game Item Editor (via GUI)
+Video Tutorial:
+
+[![Video Tutorial](http://img.youtube.com/vi/Dm-abzGHnYA/0.jpg)](https://youtu.be/Dm-abzGHnYA "Click to watch")
+
+### How to get your weapons in game
+If you have created some weapons/armor you can get them in game by the command:  
+`/item <name> [level]`.  
+Of course you don't want your players to be able to use this command, but they still should be able to use the weapons.  
+This is possible by creating a [[trader|Villagers#Trader]] or setting your weapon as a [['drop item' of some monster|Mobs]].
+
 ### Manually
 #### Weapons
 Navigate to *plugins/Rolecraft/Items/Weapons* and create a YAML file named by your weapon, e.g. *Excalibur.yml*.  
@@ -50,9 +57,3 @@ Here is an example:
       DEX: 15
       STR: 1
       DODGE: 5
-
-### How to get your weapons in game
-If you have created some weapons/armor you can get them in game by the command:  
-`/item <name> [level]`.  
-Of course you don't want your players to be able to use this command, but they still should be able to use the weapons.  
-This is possible by creating a [[trader|Villagers#Trader]] or setting your weapon as a [['drop item' of some monster|Mobs]].
