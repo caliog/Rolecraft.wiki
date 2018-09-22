@@ -1,4 +1,5 @@
-## [-->Demonstration Video](https://www.youtube.com/watch?v=MGyK8yd5u_4)
+## [Demonstration Video]
+[![Video Tutorial](http://img.youtube.com/vi/MGyK8yd5u_4/0.jpg)](https://youtu.be/MGyK8yd5u_4 "Click to watch")
 ### Quests
 The easiest way to create a quest is to do it like in the video above.  
 Think about what items the quester has to collect, which he gets as a reward and maybe which items you want to give him, when he accepts the quests. If you have all these items in your inventory type:  
