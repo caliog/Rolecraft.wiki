@@ -42,14 +42,14 @@ A curse is a prototype of an attack spell. If its triggered it shoots particles 
     defense:
       '1': 0
     curse:
-      color: COLORED
+      color: SPELL
       direction: RAY
 
 The color value determines the type and the color of the particles. Other possible values are:
 
-color: `BLACK, WHITE, COLORED, COLORFUL, GREEN, SPARK, DUST, HEART, REDSTONE, PORTAL`
+**color**: `AQUA, BLACK, BLUE, FUCHSIA, GRAY, GREEN, LIME, MAROON, NAVY, OLIVE, ORANGE, PURPLE, RED, SILVER, TEAL, WHITE, YELLOW, DOLPHIN, MAGIC, SPELL, WITCH, FLAME, HEART, SWEEP, AURA`
 
-direction: `RAY, CONE, FULL, TWIRL, AUTO_TARGET`
+**direction**: `RAY, CONE, FULL, TWIRL, AUTO_TARGET`
 
 ### How to assign spells to classes
 See [[Classes|Classes]] page.
