@@ -51,6 +51,7 @@ The color value determines the type and the color of the particles. Other possib
 
 **direction**: `RAY, CONE, FULL, TWIRL, AUTO_TARGET`
 
+_(some of them are only available for MC 1.13.1 +)_
 ### How to assign spells to classes
 See [[Classes|Classes]] page.
 
