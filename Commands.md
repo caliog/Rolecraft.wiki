@@ -4,6 +4,7 @@
 <li><a href="#guard">Guard Commands</a></li>
 <li><a href="#path">Path Commands</a></li>
 <li><a href="#msz">MobSpawnZone Commands</a></li>
+<li><a href="#mob">Mob Commands</a></li>
 <li><a href="#vg">Villager Commands</a></li>
 <li><a href="#trader">Trader Commands</a></li>
 <li><a href="#priest">Priest Commands</a></li>
@@ -53,6 +54,10 @@ means that name is required! level <i>or</i> amount is optional and tradeable is
 <tr id="row"><td>/msz info</td><td>rc.msz.info</td><td>Shows information about the local MSZ.</td></tr>
 <tr id="row"><td>/msz reset</td><td>rc.msz.reset</td><td>Kills all mobs in all spawn-zones.</td></tr>
 <tr id="row"><td>/msz next</td><td>rc.msz.next</td><td>Teleports you to the next spawn-zone.</td></tr>
+
+<tr><th><a name="mob">Mob Commands</a></th><th>Permission</th><th>Description</th></tr>
+<tr id="row"><td>/mob edit [name]</td><td>rc.mob.edit</td><td>Creates or edits a mob.</td></tr>
+<tr id="row"><td>/mob list</td><td>rc.mob.list</td><td>A list of all your mobs.</td></tr>
 
 <tr><th><a name="vg">Villager Commands</a></th><th>Permission</th><th>Description</th></tr>
 <tr id="row"><td>/vg create &#60;name&#62;</td><td>rc.villager.create</td><td>Create a villager at your position.</td></tr>
